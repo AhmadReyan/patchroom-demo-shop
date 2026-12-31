@@ -1,0 +1,11 @@
+[project]
+name = "demo-shop"
+version = "0.1.0"
+description = "A small order and pricing service"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = ["-p", "no:cacheprovider"]
